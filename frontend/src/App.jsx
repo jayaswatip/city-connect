@@ -15,6 +15,7 @@ import AdminComplaints from './pages/admin/AdminComplaints';
 import Bills from './pages/citizen/Bills';
 import Emergency from './pages/citizen/Emergency';
 import Chatbot from './pages/citizen/Chatbot';
+import GroqChatbot from './pages/citizen/GroqChatbot';
 import Announcements from './pages/citizen/Announcements';
 import Jobs from './pages/citizen/Jobs';
 import AdminAnnouncements from './pages/admin/AdminAnnouncements';
@@ -78,6 +79,14 @@ function App() {
                 element={
                   <ProtectedRoute>
                     <Chatbot />
+                  </ProtectedRoute>
+                }
+              />
+              <Route
+                path="/groq-chatbot"
+                element={
+                  <ProtectedRoute>
+                    <GroqChatbot />
                   </ProtectedRoute>
                 }
               />

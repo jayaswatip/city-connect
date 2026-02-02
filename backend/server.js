@@ -11,6 +11,7 @@ import complaintRoutes from './routes/complaint.routes.js';
 import billRoutes from './routes/bill.routes.js';
 import emergencyRoutes from './routes/emergency.routes.js';
 import chatbotRoutes from './routes/chatbot.routes.js';
+import groqchatRoutes from './routes/groqchat.routes.js';
 import announcementRoutes from './routes/announcement.routes.js';
 import jobRoutes from './routes/job.routes.js';
 
@@ -74,6 +75,7 @@ app.use('/api/complaints', complaintRoutes);
 app.use('/api/bills', billRoutes);
 app.use('/api/emergency', emergencyRoutes);
 app.use('/api/chatbot', chatbotRoutes);
+app.use('/api/groqchat', groqchatRoutes);
 app.use('/api/announcements', announcementRoutes);
 app.use('/api/jobs', jobRoutes);
 

@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { Navbar as BootstrapNavbar, Nav, Container, NavDropdown, Button, Badge } from 'react-bootstrap';
-import { useAuth } from '../../context/AuthContext';
+import { useAuth } from '../../context/useAuth';
 
 const Navbar = () => {
   const { user, logout, isAuthenticated } = useAuth();
@@ -57,10 +57,11 @@ const Navbar = () => {
                   <i className="bi bi-exclamation-circle-fill me-1"></i> Emergency
                 </Nav.Link>
 
-                {/* Chatbot Link - Visual Highlight */}
-                <Nav.Link as={Link} to="/chatbot" className="fw-medium text-secondary px-3 nav-link-hover">
+
+
+                <Nav.Link as={Link} to="/groq-chatbot" className="fw-medium text-secondary px-3 nav-link-hover">
                   <span className="d-flex align-items-center">
-                    <i className="bi bi-robot me-1 text-info"></i> Chatbot
+                    <i className="bi bi-stars me-1 text-info"></i> Groq Chatbot
                   </span>
                 </Nav.Link>
 

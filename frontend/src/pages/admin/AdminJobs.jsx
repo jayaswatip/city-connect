@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Container, Card, Button, Row, Col, Modal, Form, Alert, Badge } from 'react-bootstrap';
 import axios from 'axios';
-import { useAuth } from '../../context/AuthContext';
+import { useAuth } from '../../context/useAuth';
 import { motion } from 'framer-motion';
 
 const AdminJobs = () => {
